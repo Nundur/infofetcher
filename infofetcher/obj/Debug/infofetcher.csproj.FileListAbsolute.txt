@@ -1,0 +1,15 @@
+C:\Users\diak\source\repos\infofetcher\infofetcher\bin\Debug\infofetcher.exe.config
+C:\Users\diak\source\repos\infofetcher\infofetcher\bin\Debug\infofetcher.exe
+C:\Users\diak\source\repos\infofetcher\infofetcher\bin\Debug\infofetcher.pdb
+C:\Users\diak\source\repos\infofetcher\infofetcher\obj\Debug\infofetcher.csproj.AssemblyReference.cache
+C:\Users\diak\source\repos\infofetcher\infofetcher\obj\Debug\infofetcher.csproj.SuggestedBindingRedirects.cache
+C:\Users\diak\source\repos\infofetcher\infofetcher\obj\Debug\infofetcher.csproj.CoreCompileInputs.cache
+C:\Users\diak\source\repos\infofetcher\infofetcher\obj\Debug\infofetcher.exe
+C:\Users\diak\source\repos\infofetcher\infofetcher\obj\Debug\infofetcher.pdb
+C:\Users\Nandi\Desktop\infofetcher\infofetcher\bin\Debug\infofetcher.exe.config
+C:\Users\Nandi\Desktop\infofetcher\infofetcher\bin\Debug\infofetcher.exe
+C:\Users\Nandi\Desktop\infofetcher\infofetcher\bin\Debug\infofetcher.pdb
+C:\Users\Nandi\Desktop\infofetcher\infofetcher\obj\Debug\infofetcher.csproj.AssemblyReference.cache
+C:\Users\Nandi\Desktop\infofetcher\infofetcher\obj\Debug\infofetcher.csproj.CoreCompileInputs.cache
+C:\Users\Nandi\Desktop\infofetcher\infofetcher\obj\Debug\infofetcher.exe
+C:\Users\Nandi\Desktop\infofetcher\infofetcher\obj\Debug\infofetcher.pdb
